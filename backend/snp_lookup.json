@@ -1,0 +1,137 @@
+{
+  "rs1426654": {
+    "trait": "skin_tone",
+    "label": "Skin tone",
+    "genotypes": {
+      "AA": { "value": "light", "confidence": 0.91 },
+      "AG": { "value": "medium", "confidence": 0.86 },
+      "GG": { "value": "dark", "confidence": 0.90 }
+    }
+  },
+  "rs16891982": {
+    "trait": "skin_tone",
+    "label": "Skin tone",
+    "genotypes": {
+      "GG": { "value": "light", "confidence": 0.84 },
+      "CG": { "value": "medium", "confidence": 0.80 },
+      "CC": { "value": "dark", "confidence": 0.82 }
+    }
+  },
+  "rs28777": {
+    "trait": "skin_tone",
+    "label": "Skin tone",
+    "genotypes": {
+      "AA": { "value": "light", "confidence": 0.81 },
+      "AC": { "value": "medium", "confidence": 0.78 },
+      "CC": { "value": "dark", "confidence": 0.80 }
+    }
+  },
+  "rs12913832": {
+    "trait": "eye_color",
+    "label": "Eye color",
+    "genotypes": {
+      "GG": { "value": "blue", "confidence": 0.87 },
+      "AG": { "value": "green", "confidence": 0.82 },
+      "AA": { "value": "brown", "confidence": 0.90 }
+    }
+  },
+  "rs2402130": {
+    "trait": "eye_color",
+    "label": "Eye color",
+    "genotypes": {
+      "AA": { "value": "blue", "confidence": 0.80 },
+      "AG": { "value": "green", "confidence": 0.76 },
+      "GG": { "value": "brown", "confidence": 0.79 }
+    }
+  },
+  "rs12896399": {
+    "trait": "eye_color",
+    "label": "Eye color",
+    "genotypes": {
+      "GG": { "value": "blue", "confidence": 0.75 },
+      "GT": { "value": "green", "confidence": 0.72 },
+      "TT": { "value": "brown", "confidence": 0.77 }
+    }
+  },
+  "rs1805007": {
+    "trait": "hair_color",
+    "label": "Hair color",
+    "genotypes": {
+      "CC": { "value": "non-red", "confidence": 0.83 },
+      "CT": { "value": "red", "confidence": 0.80 },
+      "TT": { "value": "red", "confidence": 0.85 }
+    }
+  },
+  "rs4959270": {
+    "trait": "hair_color",
+    "label": "Hair color",
+    "genotypes": {
+      "CC": { "value": "dark", "confidence": 0.77 },
+      "AC": { "value": "blonde", "confidence": 0.74 },
+      "AA": { "value": "blonde", "confidence": 0.76 }
+    }
+  },
+  "rs17822931": {
+    "trait": "hair_texture",
+    "label": "Hair texture",
+    "genotypes": {
+      "CC": { "value": "straight", "confidence": 0.78 },
+      "CT": { "value": "wavy", "confidence": 0.74 },
+      "TT": { "value": "curly", "confidence": 0.80 }
+    }
+  },
+  "rs35264875": {
+    "trait": "hair_texture",
+    "label": "Hair texture",
+    "genotypes": {
+      "TT": { "value": "straight", "confidence": 0.70 },
+      "CT": { "value": "wavy", "confidence": 0.72 },
+      "CC": { "value": "curly", "confidence": 0.71 }
+    }
+  },
+  "rs6119471": {
+    "trait": "freckles",
+    "label": "Freckles",
+    "genotypes": {
+      "CC": { "value": "absent", "confidence": 0.72 },
+      "CG": { "value": "absent", "confidence": 0.70 },
+      "GG": { "value": "present", "confidence": 0.75 }
+    }
+  },
+  "rs1393350": {
+    "trait": "tanning",
+    "label": "Tanning ability",
+    "genotypes": {
+      "GG": { "value": "low", "confidence": 0.71 },
+      "AG": { "value": "medium", "confidence": 0.73 },
+      "AA": { "value": "high", "confidence": 0.76 }
+    }
+  },
+  "rs3827760": {
+    "trait": "ear_lobe",
+    "label": "Ear lobe",
+    "genotypes": {
+      "AA": { "value": "attached", "confidence": 0.78 },
+      "AG": { "value": "free", "confidence": 0.74 },
+      "GG": { "value": "free", "confidence": 0.76 }
+    }
+  },
+  "rs4648379": {
+    "trait": "face_width",
+    "label": "Face width",
+    "genotypes": {
+      "CC": { "value": "narrow", "confidence": 0.67 },
+      "CT": { "value": "broad", "confidence": 0.65 },
+      "TT": { "value": "broad", "confidence": 0.68 }
+    }
+  },
+  "rs7559271": {
+    "trait": "jaw_structure",
+    "label": "Jaw structure",
+    "genotypes": {
+      "GG": { "value": "soft", "confidence": 0.65 },
+      "CG": { "value": "square", "confidence": 0.63 },
+      "CC": { "value": "square", "confidence": 0.66 }
+    }
+  }
+}
